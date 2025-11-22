@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEHDI A.J FOUNDATION</title>
+
+<style>
+/* ========================= */
+/*     MOBILE OPTIMIZED      */
+/* ========================= */
+:root {
+    --glass: rgba(255,255,255,0.18);
+    --glass-strong: rgba(255,255,255,0.28);
+    --border: rgba(255,255,255,0.35);
+    --blue: #61b0ff;
+    --white: #fff;
+    --dark: #5286bd;
+}
+
+/* Smooth Rendering */
+* {
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    background: #0d1b2a; /* flat background for speed */
+    color: var(--white);
+}
+
+/* Frosted Glass (Mobile Friendly) */
+.glass {
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    padding: 20px;
+}
+
+/* BRANDING */
+.branding {
+    text-align: center;
+    padding: 25px 10px;
+}
+
+.branding h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* HERO */
+header {
+    padding: 100px 20px 70px;
+    text-align: center;
+    background: linear-gradient(135deg, #0d1b2a, #1b263b);
+}
+
+header h2 {
+    font-size: 2.2rem;
+    margin: 0;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+/* NAVBAR (Optimized for Mobile) */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px;
+    background: #1b263b;
+}
+
+nav a {
+    background: var(--glass-strong);
+    padding: 10px 18px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    border: 1px solid var(--border);
+    font-size: 0.9rem;
+}
+
+/* SECTIONS */
+section {
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.title {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+}
+
+/* PROGRAMS */
+.programs {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 12px;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* DONATE */
+.donate {
+    text-align: center;
+}
+
+.donate a {
+    padding: 12px 30px;
+    background: var(--white);
+    color: var(--dark);
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* CONTACT FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+}
+
+form button {
+    padding: 12px;
+    background: var(--white);
+    color: var(--dark);
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1b263b;
+    color: white;
+    margin-top: 40px;
+}
+
+/* SUPER MOBILE FRIENDLY */
+@media (max-width: 420px) {
+    header h2 {
+        font-size: 1.6rem;
+    }
+    nav a {
+        padding: 8px 14px;
+        font-size: 0.8rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- BRANDING -->
+<div class="branding">
+    <h1>MEHDI A.J FOUNDATION</h1>
+    <img src=" ">
+</div>
+
+<!-- HERO -->
+<header>
+    <h2>Helping Humanity, Every Day</h2>
+    <p>Together, we change lives with compassion.</p>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#donate">Donate</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="title">About Us</h2>
+    <div class="glass">
+        TRADE WITH ALLAH VIA CHARITY (IMAM ALI A.S)<br>
+        MEHDI A.J FOUNDATION is dedicated to humanitarian support, providing 
+        food, education, and medical aid to families and communities in need.
+    </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs">
+    <h2 class="title">Our Programs</h2>
+    <div class="programs">
+        <div class="glass">
+            <h3>Food Assistance</h3>
+            <p>Weekly and monthly food distribution for families.</p>
+        </div>
+        <div class="glass">
+            <h3>Education Support</h3>
+            <p>School materials, fees, and mentorship programs.</p>
+        </div>
+        <div class="glass">
+            <h3>Healthcare</h3>
+            <p>Outreach, medicine supply, and medical missions.</p>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+    <h2 class="title">Gallery</h2>
+    <div class="gallery">
+        <img src="IMG_0276.JPG">
+        <img src="1234.JPG">
+        <img src="3.JPG">
+        <img src="4.JPG">
+        <img src="123.JPG">
+        <img src="5.JPG">
+    </div>
+</section>
+
+<!-- DONATE -->
+<section id="donate">
+    <h2 class="title">Support Us</h2>
+    <div class="donate glass">
+        <p>Your support helps change lives.</p>
+        <a href="#">Donate Now</a>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="title">Contact Us</h2>
+    <div class="glass">
+        <form>
+            <input type="text" placeholder="Your name">
+            <input type="email" placeholder="Your email">
+            <textarea rows="4" placeholder="Your message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+<h3>CONTACT : 03299359181</h3>
+
+<footer>
+    © 2025 MEHDI A.J FOUNDATION — All Rights Reserved
+</footer>
+
+</body>
+</html>
